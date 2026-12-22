@@ -44,5 +44,3 @@ jobs:
       - name: Deploy
         id: deployment
         uses: actions/configure-pages@v5
-        with:
-          static_site_generator: astro # o deja sin este campo; Pages publica el artefacto tal cual
