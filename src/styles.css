@@ -1,0 +1,29 @@
+.portfolio-blue-bg {
+  background-color: #132237;
+}
+
+.porfolio-blue-bg-primary {
+  background-color: #2a929b;
+}
+
+.portfolio-blue-primary {
+  color: #2a929b;
+}
+
+@media screen and (min-width: 1024px) {
+  .container-scroll {
+    scroll-margin-top: 200px !important;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .container-scroll {
+    scroll-margin-top: 150px !important;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .container-scroll {
+    scroll-margin-top: 200px !important;
+  }
+}

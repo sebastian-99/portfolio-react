@@ -1,0 +1,105 @@
+{
+  "nav": {
+    "about": "About me",
+    "experience": "Experience",
+    "projects": "Projects",
+    "skills": "Skills",
+    "education": "Education",
+    "contactMe": "Contact me"
+  },
+  "hero": {
+    "greeting": "¡Hi!, i'm",
+    "role": "Frontend Developer",
+    "about": "Full Stack Developer specializing in Frontend with 4 years of experience across the full development lifecycle. I focus on building seamless, well-structured user interfaces while integrating services, APIs, and databases to deliver complete solutions.",
+    "btnProjects": "View Projects",
+    "btnCV": {
+      "title": "Download CV",
+      "url": "1iHwpoq38p9XLWgMWmAmjy6scnOi6DvmD"
+    },
+    "techStack": "Tech Stack Highlights"
+  },
+  "career": {
+    "title": "Career",
+    "job": [
+      {
+        "name": "Active Virtual Gym (Web & Mobile)",
+        "points": [
+          "Developed a comprehensive exercise system featuring video workouts, weight tracking, BMI calculation, and diet plans.",
+          "Implemented the backend using Laravel with a REST API architecture.",
+          "Implemented the frontend using CSS, Bootstrap and Laravel Blades.",
+          "Created the native mobile application for iOS and Android using Flutter."
+        ]
+      },
+      {
+        "name": "ModelManía (E-Commerce)",
+        "points": [
+          "Designed a web system for selling F1 and motorsports collectible items.",
+          "Used React for the frontend using CSS, Bootstrap and Laravel for the backend.",
+          "Implemented Stripe as a secure payment method for various items within the system.",
+          "Integrated parcel logistics with WeShip."
+        ]
+      }
+    ],
+    "independent": [
+      {
+        "name": "Bullseye-App (React/Native)",
+        "points": [
+          "Developed a cross-platform mobile application to track arrows, scoring, and sets for archery practice.",
+          "Implemented global state management using Redux/Context API and navigation with React Navigation.",
+          "Used Expo for the development workflow and testing on physical devices."
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "projects": [
+      {
+        "name": "Active Virtual Gym (Web)",
+        "description": "Subscription-based web platform designed for personalized fitness and wellness, featuring video streaming for workout routines, health tracking tools like BMI calculators, and customized nutrition and meal plans."
+      },
+      {
+        "name": "Active Virtual Gym (Mobil)",
+        "description": "Cross-platform mobile application developed with Flutter under a subscription model, designed for comprehensive fitness and wellness coaching. Features video streaming workouts, health tracking tools like weight and BMI calculators, and personalized nutrition and meal plans."
+      },
+      {
+        "name": "ModelManía (E-Commerce)",
+        "description": "E-commerce web platform specialized in Formula 1 and motorsports merchandise, including die-cast model cars, apparel, and caps. Integrates secure payment processing and shipping logistics to deliver a seamless shopping experience for racing enthusiasts."
+      },
+      {
+        "name": "BullsEye",
+        "description": "Cross-platform mobile application designed for archery practice to track arrow counts, scoring, and sets. Features structured performance recording to monitor accuracy and progress during training sessions."
+      }
+    ]
+  },
+  "skills": {
+    "title": "Technical Skills",
+    "skills": [
+      "Programming Languages",
+      "Frameworks/Libraries",
+      "Databases",
+      "Tools"
+    ],
+    "education": {
+      "title": "Degree",
+      "educations": [
+        {
+          "degree": "B.Eng. in Software Development and Management",
+          "college": "Universidad Tecnológica del Valle de Toluca (2020 - 2022)"
+        }
+      ]
+    },
+    "certifications": {
+      "title": "Certifications",
+      "certifications": [
+        {
+          "name": "Front-end Developer from Meta | Coursera",
+          "url": "https://coursera.org/verify/professional-cert/BUFYO3CZH59F"
+        }
+      ]
+    }
+  },
+  "footer": {
+    "title": "Get In Touch"
+  }
+}

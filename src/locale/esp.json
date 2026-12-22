@@ -1,0 +1,105 @@
+{
+  "nav": {
+    "about": "Sobre mi",
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "skills": "Habilidades",
+    "education": "Educación",
+    "contactMe": "Contactame"
+  },
+  "hero": {
+    "greeting": "¡Hola!, soy",
+    "role": "Desarrollador Frontend",
+    "about": "Desarrollador Full Stack con especialidad en Frontend y 4 años de experiencia en el ciclo completo de desarrollo. Me enfoco en crear experiencias de interfaz fluidas y bien estructuradas, integrando servicios, APIs y bases de datos para entregar soluciones completas.",
+    "btnProjects": "Ver Proyectos",
+    "btnCV": {
+      "title": "Descargar CV",
+      "url": "1gM14f22yKG3b5MjeWHmU8DeS4-ck-lKx"
+    },
+    "techStack": "Tecnologías Destacadas"
+  },
+  "career": {
+    "title": "Profesión",
+    "job": [
+      {
+        "name": "Active Virtual Gym (Web & Mobile)",
+        "points": [
+          "Se desarrolló un sistema integral de ejercicio que incluye rutinas en video, seguimiento del peso, cálculo del IMC y planes de alimentación.",
+          "Se implementó el backend utilizando Laravel con una arquitectura de API REST.",
+          "Se implementó el frontend utilizando CSS, Bootstrap y Laravel Blade.",
+          "Se creó la aplicación móvil nativa para iOS y Android utilizando Flutter."
+        ]
+      },
+      {
+        "name": "ModelManía (E-Commerce)",
+        "points": [
+          "Diseñé un sistema web para la venta de artículos de colección de la F1 y deportes de motor.",
+          "Se utilizó React para el frontend con CSS y Bootstrap y Laravel para el backend.",
+          "Se implementó Stripe como método de pago seguro para diversos elementos dentro del sistema.",
+          "Logística integral de paquetería con WeShip."
+        ]
+      }
+    ],
+    "independent": [
+      {
+        "name": "Bullseye-App (React/Native)",
+        "points": [
+          "Desarrollé una aplicación móvil multiplataforma para realizar un seguimiento de las flechas, la puntuación y las series en la práctica de tiro con arco.",
+          "Se implementó la gestión del estado global mediante Redux/Context API y la navegación con React Navigation.",
+          "Se utilizó Expo para el flujo de trabajo de desarrollo y para realizar pruebas en dispositivos físicos."
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Projectos realizados",
+    "projects": [
+      {
+        "name": "Active Virtual Gym (Web)",
+        "description": "Plataforma web basada en suscripción, diseñada para el fitness y el bienestar personalizados; incluye transmisión de video con rutinas de ejercicio, herramientas de seguimiento de la salud como calculadoras de IMC, así como planes de nutrición y alimentación adaptados a cada usuario."
+      },
+      {
+        "name": "Active Virtual Gym (Mobil)",
+        "description": "Aplicación móvil multiplataforma desarrollada con Flutter bajo un modelo de suscripción, diseñada para ofrecer un acompañamiento integral en materia de fitness y bienestar. Incluye entrenamientos en vídeo, herramientas de seguimiento de la salud como calculadoras de peso e IMC, así como planes de nutrición y alimentación personalizados."
+      },
+      {
+        "name": "ModelManía (E-Commerce)",
+        "description": "Plataforma de comercio electrónico especializada en artículos de Fórmula 1 y deportes de motor, que incluye modelos de coches a escala, ropa y gorras. Integra sistemas de pago seguro y logística de envíos para ofrecer una experiencia de compra fluida a los aficionados a las carreras."
+      },
+      {
+        "name": "BullsEye",
+        "description": "Aplicación móvil multiplataforma diseñada para la práctica del tiro con arco, que permite realizar un seguimiento del número de flechas, la puntuación y las series. Incluye un sistema estructurado de registro del rendimiento para supervisar la precisión y el progreso durante las sesiones de entrenamiento."
+      }
+    ]
+  },
+  "skills": {
+    "title": "Habilidades Técnicas",
+    "skills": [
+      "Lenguajes de programación",
+      "Frameworks/Librerías",
+      "Bases de datos",
+      "Herramientas"
+    ],
+    "education": {
+      "title": "Educación",
+      "educations": [
+        {
+          "degree": "Ing. en Desarrollo y Gestión de Software",
+          "college": "Universidad Tecnológica del Valle de Toluca (2020 - 2022)"
+        }
+      ]
+    },
+    "certifications": {
+      "title": "Certificaciones",
+      "certifications": [
+        {
+          "name": "Front-end Developer from Meta | Coursera",
+          "url": " https://coursera.org/verify/professional-cert/BUFYO3CZH59F"
+        }
+      ]
+    }
+  },
+  "footer": {
+    "title": "Contáctame"
+  }
+}

@@ -1,0 +1,25 @@
+.header-links {
+  color: white;
+}
+
+.header-links:hover {
+  color: rgb(80, 148, 224);
+}
+
+.header-links:focus {
+  color: rgb(80, 148, 224) !important;
+}
+
+.selected-language {
+  background-color: #132237;
+}
+.selected-language:hover {
+  background-color: #132237;
+}
+
+.select-language {
+  background-color: white;
+}
+.select-language:hover {
+  background-color: rgba(128, 128, 128, 0.308);
+}
